@@ -1,6 +1,39 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     /* ==========================================================================
+       Lenis Smooth Scroll Initialization
+       ========================================================================== */
+    const lenis = new Lenis({
+        duration: 1.5,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), 
+        direction: 'vertical',
+        gestureDirection: 'vertical',
+        smooth: true,
+        smoothTouch: false,
+        touchMultiplier: 2,
+    });
+
+    function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+    }
+    requestAnimationFrame(raf);
+
+    // Update smooth scroll for all anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId && targetId !== '#') {
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    lenis.scrollTo(targetElement, { offset: -80 });
+                }
+            }
+        });
+    });
+
+    /* ==========================================================================
        Mobile Navigation Toggle
        ========================================================================== */
     const hamburger = document.getElementById('hamburger');

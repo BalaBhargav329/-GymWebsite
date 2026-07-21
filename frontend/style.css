@@ -37,7 +37,6 @@
 }
 
 html {
-    scroll-behavior: smooth;
     font-size: 16px;
 }
 
@@ -1253,30 +1252,30 @@ img {
    ========================================================================== */
 .reveal {
     opacity: 0;
-    transform: translate3d(0, 50px, 0);
-    transition: opacity 0.8s var(--easing-standard), transform 0.8s var(--easing-standard);
+    transform: translate3d(0, 40px, 0) scale(0.98);
+    transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
     will-change: opacity, transform;
 }
 
 .reveal.active {
     opacity: 1;
-    transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0) scale(1);
 }
 
 .reveal-left {
-    transform: translate3d(-50px, 0, 0);
+    transform: translate3d(-40px, 0, 0) scale(0.98);
 }
 
 .reveal-left.active {
-    transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0) scale(1);
 }
 
 .reveal-right {
-    transform: translate3d(50px, 0, 0);
+    transform: translate3d(40px, 0, 0) scale(0.98);
 }
 
 .reveal-right.active {
-    transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0) scale(1);
 }
 
 /* ==========================================================================

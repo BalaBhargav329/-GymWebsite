@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronPulse Fitness | Premium Gym</title>
+    <meta name="description" content="Join IronPulse Fitness. Premium gym facilities, expert trainers, and dynamic classes to help you crush your fitness goals.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">IRON<span>PULSE</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Programs</a></li>
+                <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link btn-nav">Join Now</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h4 class="subtitle">UNLEASH YOUR POTENTIAL</h4>
+            <h1 class="title">BUILD YOUR <span>PERFECT</span> BODY</h1>
+            <p class="description">State-of-the-art equipment, elite trainers, and a community that pushes you to be your best self. Start your fitness journey today.</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary">View Plans</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container grid-2">
+            <div class="about-image reveal reveal-left">
+                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop" alt="Gym workout">
+                <div class="experience-badge">
+                    <span class="num">15+</span>
+                    <span class="text">Years of<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-content reveal reveal-right">
+                <h4 class="section-subtitle">ABOUT US</h4>
+                <h2 class="section-title">WE ARE MORE THAN JUST A GYM</h2>
+                <p>IronPulse Fitness is a premium strength and conditioning facility designed for those who are serious about their goals. We believe in hard work, dedication, and building a strong community.</p>
+                <p>Whether you're a beginner or a professional athlete, our world-class trainers and top-tier equipment will provide you with everything you need to succeed.</p>
+                
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <i class='bx bx-user'></i>
+                        <h3 class="counter" data-target="2500">0</h3>
+                        <p>Active Members</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class='bx bx-dumbbell'></i>
+                        <h3 class="counter" data-target="45">0</h3>
+                        <p>Expert Trainers</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class='bx bx-calendar-star'></i>
+                        <h3 class="counter" data-target="80">0</h3>
+                        <p>Weekly Classes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding bg-dark" id="services">
+        <div class="container text-center reveal">
+            <h4 class="section-subtitle">OUR PROGRAMS</h4>
+            <h2 class="section-title">WHAT WE OFFER</h2>
+        </div>
+        <div class="container grid-3 mt-4">
+            <!-- Program 1 -->
+            <div class="service-card reveal">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&auto=format&fit=crop" alt="Strength Training">
+                    <div class="service-icon"><i class='bx bx-dumbbell'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Strength Training</h3>
+                    <p>Build muscle, increase power, and transform your physique with our elite strength and conditioning zones.</p>
+                    <a href="#" class="service-link">Read More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+            <!-- Program 2 -->
+            <div class="service-card reveal" style="transition-delay: 0.1s">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&w=600&auto=format&fit=crop" alt="Cardio Fitness">
+                    <div class="service-icon"><i class='bx bx-run'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Cardio Fitness</h3>
+                    <p>Improve your endurance and heart health with our extensive range of premium cardiovascular equipment.</p>
+                    <a href="#" class="service-link">Read More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+            <!-- Program 3 -->
+            <div class="service-card reveal" style="transition-delay: 0.2s">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format&fit=crop" alt="Personal Training">
+                    <div class="service-icon"><i class='bx bx-target-lock'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Personal Training</h3>
+                    <p>Get 1-on-1 guidance, customized workout plans, and nutrition advice from our certified personal trainers.</p>
+                    <a href="#" class="service-link">Read More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+            <!-- Program 4 -->
+            <div class="service-card reveal">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f4ff?q=80&w=600&auto=format&fit=crop" alt="CrossFit">
+                    <div class="service-icon"><i class='bx bxs-hot'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>CrossFit</h3>
+                    <p>High-intensity functional training designed to optimize physical competence in all fitness domains.</p>
+                    <a href="#" class="service-link">Read More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+            <!-- Program 5 -->
+            <div class="service-card reveal" style="transition-delay: 0.1s">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600&auto=format&fit=crop" alt="Yoga & Mobility">
+                    <div class="service-icon"><i class='bx bx-body'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Yoga & Mobility</h3>
+                    <p>Enhance flexibility, core strength, and mental focus with our guided yoga and active recovery classes.</p>
+                    <a href="#" class="service-link">Read More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+            <!-- Program 6 -->
+            <div class="service-card reveal" style="transition-delay: 0.2s">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?q=80&w=600&auto=format&fit=crop" alt="Weight Loss">
+                    <div class="service-icon"><i class='bx bx-trending-down'></i></div>
+                </div>
+                <div class="service-info">
+                    <h3>Weight Loss</h3>
+                    <p>Structured programs combining nutrition coaching and fat-burning workouts to achieve sustainable results.</p>
+                    <a href="#" class="service-link">Read More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule section-padding" id="schedule">
+        <div class="container text-center reveal">
+            <h4 class="section-subtitle">TIMETABLE</h4>
+            <h2 class="section-title">CLASS SCHEDULE</h2>
+        </div>
+        <div class="container mt-4 reveal">
+            <div class="table-responsive">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                            <th>Saturday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">06:00 AM</td>
+                            <td>
+                                <h4>CrossFit</h4>
+                                <span>Mike Davis</span>
+                            </td>
+                            <td>
+                                <h4>Yoga Flow</h4>
+                                <span>Sarah Jenkins</span>
+                            </td>
+                            <td>
+                                <h4>HIIT</h4>
+                                <span>Alex Turner</span>
+                            </td>
+                            <td>
+                                <h4>Powerlifting</h4>
+                                <span>John Doe</span>
+                            </td>
+                            <td>
+                                <h4>CrossFit</h4>
+                                <span>Mike Davis</span>
+                            </td>
+                            <td>
+                                <h4>Open Gym</h4>
+                                <span>Staff</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">10:00 AM</td>
+                            <td>
+                                <h4>Body Pump</h4>
+                                <span>Emma Watson</span>
+                            </td>
+                            <td>
+                                <h4>Boxing</h4>
+                                <span>Ray Charles</span>
+                            </td>
+                            <td>
+                                <h4>Pilates</h4>
+                                <span>Sarah Jenkins</span>
+                            </td>
+                            <td>
+                                <h4>HIIT</h4>
+                                <span>Alex Turner</span>
+                            </td>
+                            <td>
+                                <h4>Body Pump</h4>
+                                <span>Emma Watson</span>
+                            </td>
+                            <td>
+                                <h4>Yoga Flow</h4>
+                                <span>Sarah Jenkins</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">04:00 PM</td>
+                            <td>
+                                <h4>Boxing</h4>
+                                <span>Ray Charles</span>
+                            </td>
+                            <td>
+                                <h4>CrossFit</h4>
+                                <span>Mike Davis</span>
+                            </td>
+                            <td>
+                                <h4>Body Building</h4>
+                                <span>John Doe</span>
+                            </td>
+                            <td>
+                                <h4>Zumba</h4>
+                                <span>Lisa Ray</span>
+                            </td>
+                            <td>
+                                <h4>Boxing</h4>
+                                <span>Ray Charles</span>
+                            </td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">07:00 PM</td>
+                            <td>
+                                <h4>HIIT</h4>
+                                <span>Alex Turner</span>
+                            </td>
+                            <td>
+                                <h4>Powerlifting</h4>
+                                <span>John Doe</span>
+                            </td>
+                            <td>
+                                <h4>Yoga Flow</h4>
+                                <span>Sarah Jenkins</span>
+                            </td>
+                            <td>
+                                <h4>CrossFit</h4>
+                                <span>Mike Davis</span>
+                            </td>
+                            <td>
+                                <h4>Body Pump</h4>
+                                <span>Emma Watson</span>
+                            </td>
+                            <td>-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers section-padding bg-dark" id="trainers">
+        <div class="container text-center reveal">
+            <h4 class="section-subtitle">EXPERT TEAM</h4>
+            <h2 class="section-title">MEET OUR TRAINERS</h2>
+        </div>
+        <div class="container grid-3 mt-4">
+            <!-- Trainer 1 -->
+            <div class="trainer-card reveal">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1567598508481-65985588e295?q=80&w=400&auto=format&fit=crop" alt="Trainer 1">
+                    <div class="trainer-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-facebook'></i></a>
+                    </div>
+                </div>
+                <div class="trainer-info">
+                    <h3>Mike Davis</h3>
+                    <span>CrossFit & Strength</span>
+                    <p>Former competitive weightlifter with 10 years of coaching experience.</p>
+                </div>
+            </div>
+            <!-- Trainer 2 -->
+            <div class="trainer-card reveal" style="transition-delay: 0.1s">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?q=80&w=400&auto=format&fit=crop" alt="Trainer 2">
+                    <div class="trainer-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-facebook'></i></a>
+                    </div>
+                </div>
+                <div class="trainer-info">
+                    <h3>Sarah Jenkins</h3>
+                    <span>Yoga & Mobility</span>
+                    <p>Certified yoga instructor focusing on core strength and injury prevention.</p>
+                </div>
+            </div>
+            <!-- Trainer 3 -->
+            <div class="trainer-card reveal" style="transition-delay: 0.2s">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=400&auto=format&fit=crop" alt="Trainer 3">
+                    <div class="trainer-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-facebook'></i></a>
+                    </div>
+                </div>
+                <div class="trainer-info">
+                    <h3>Alex Turner</h3>
+                    <span>HIIT & Fat Loss</span>
+                    <p>High-energy motivator dedicated to helping clients achieve weight loss goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section-padding" id="pricing">
+        <div class="container text-center reveal">
+            <h4 class="section-subtitle">MEMBERSHIPS</h4>
+            <h2 class="section-title">CHOOSE YOUR PLAN</h2>
+        </div>
+        <div class="container grid-3 mt-4 align-items-center">
+            <!-- Basic Plan -->
+            <div class="pricing-card reveal">
+                <div class="pricing-header">
+                    <h3>Basic Plan</h3>
+                    <div class="price"><span>$</span>39<span>/mo</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class='bx bx-check'></i> Access to gym equipment</li>
+                    <li><i class='bx bx-check'></i> Locker room access</li>
+                    <li><i class='bx bx-x' style='color: #666;'></i> Group fitness classes</li>
+                    <li><i class='bx bx-x' style='color: #666;'></i> Personal training</li>
+                    <li><i class='bx bx-x' style='color: #666;'></i> Spa & Sauna access</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Select Plan</a>
+            </div>
+            <!-- Pro Plan -->
+            <div class="pricing-card recommended reveal" style="transition-delay: 0.1s">
+                <div class="badge">Recommended</div>
+                <div class="pricing-header">
+                    <h3>Pro Plan</h3>
+                    <div class="price"><span>$</span>69<span>/mo</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class='bx bx-check'></i> Access to gym equipment</li>
+                    <li><i class='bx bx-check'></i> Locker room access</li>
+                    <li><i class='bx bx-check'></i> Group fitness classes</li>
+                    <li><i class='bx bx-check'></i> 1 PT Session / month</li>
+                    <li><i class='bx bx-x' style='color: #666;'></i> Spa & Sauna access</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary">Select Plan</a>
+            </div>
+            <!-- Elite Plan -->
+            <div class="pricing-card reveal" style="transition-delay: 0.2s">
+                <div class="pricing-header">
+                    <h3>Elite Plan</h3>
+                    <div class="price"><span>$</span>99<span>/mo</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class='bx bx-check'></i> Access to gym equipment</li>
+                    <li><i class='bx bx-check'></i> Locker room access</li>
+                    <li><i class='bx bx-check'></i> Unlimited group classes</li>
+                    <li><i class='bx bx-check'></i> 4 PT Sessions / month</li>
+                    <li><i class='bx bx-check'></i> Spa & Sauna access</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Select Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding bg-dark" id="gallery">
+        <div class="container text-center reveal">
+            <h4 class="section-subtitle">OUR GYM</h4>
+            <h2 class="section-title">FACILITY GALLERY</h2>
+        </div>
+        <div class="container mt-4">
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1576678927484-cc907cb5f296?q=80&w=600&auto=format&fit=crop" alt="Gallery 1">
+                    <div class="gallery-overlay"><i class='bx bx-search'></i></div>
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.1s">
+                    <img src="https://images.unsplash.com/photo-1593079831268-3381b0c1239b?q=80&w=600&auto=format&fit=crop" alt="Gallery 2">
+                    <div class="gallery-overlay"><i class='bx bx-search'></i></div>
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.2s">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop" alt="Gallery 3">
+                    <div class="gallery-overlay"><i class='bx bx-search'></i></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=600&auto=format&fit=crop" alt="Gallery 4">
+                    <div class="gallery-overlay"><i class='bx bx-search'></i></div>
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.1s">
+                    <img src="https://images.unsplash.com/photo-1581009137042-c552e485697a?q=80&w=600&auto=format&fit=crop" alt="Gallery 5">
+                    <div class="gallery-overlay"><i class='bx bx-search'></i></div>
+                </div>
+                <div class="gallery-item reveal" style="transition-delay: 0.2s">
+                    <img src="https://images.unsplash.com/photo-1637430308606-25af098698bf?q=80&w=600&auto=format&fit=crop" alt="Gallery 6">
+                    <div class="gallery-overlay"><i class='bx bx-search'></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container text-center reveal">
+            <h4 class="section-subtitle">SUCCESS STORIES</h4>
+            <h2 class="section-title">WHAT OUR MEMBERS SAY</h2>
+        </div>
+        <div class="container grid-3 mt-4">
+            <div class="testimonial-card reveal">
+                <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                <p class="review-text">"Joining IronPulse was the best decision I've made for my health. The trainers are incredibly supportive, and the community keeps me motivated. I've lost 20lbs in 3 months!"</p>
+                <div class="client-info">
+                    <div class="client-rating">
+                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                    </div>
+                    <h4>David Miller</h4>
+                    <span>Pro Member</span>
+                </div>
+            </div>
+            <div class="testimonial-card reveal" style="transition-delay: 0.1s">
+                <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                <p class="review-text">"The CrossFit classes here are top-notch. The facility has everything you need and more. It's clean, spacious, and the energy is unmatched. Highly recommended."</p>
+                <div class="client-info">
+                    <div class="client-rating">
+                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                    </div>
+                    <h4>Jessica Thompson</h4>
+                    <span>Elite Member</span>
+                </div>
+            </div>
+            <div class="testimonial-card reveal" style="transition-delay: 0.2s">
+                <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                <p class="review-text">"I love the variety of classes offered. Sarah's yoga class is the perfect recovery after heavy lifting days. The environment is welcoming for all fitness levels."</p>
+                <div class="client-info">
+                    <div class="client-rating">
+                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star-half'></i>
+                    </div>
+                    <h4>Michael Scott</h4>
+                    <span>Basic Member</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding bg-dark" id="contact">
+        <div class="container grid-2">
+            <div class="contact-info reveal reveal-left">
+                <h4 class="section-subtitle">GET IN TOUCH</h4>
+                <h2 class="section-title">READY TO START?</h2>
+                <p class="mb-4">Drop us a message and we'll get back to you as soon as possible. Or better yet, visit us in person!</p>
+                
+                <div class="info-item">
+                    <div class="icon"><i class='bx bx-map'></i></div>
+                    <div class="details">
+                        <h4>Location</h4>
+                        <p>123 Fitness Blvd, Iron City, CA 90210</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon"><i class='bx bx-phone'></i></div>
+                    <div class="details">
+                        <h4>Phone</h4>
+                        <p>987654323</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon"><i class='bx bx-envelope'></i></div>
+                    <div class="details">
+                        <h4>Email</h4>
+                        <p>info@ironpulsefitness.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon"><i class='bx bx-time-five'></i></div>
+                    <div class="details">
+                        <h4>Opening Hours</h4>
+                        <p>Mon - Fri: 5:00 AM - 11:00 PM<br>Sat - Sun: 7:00 AM - 8:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form reveal reveal-right">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-group">
+                        <input type="tel" id="phone" placeholder="Phone Number">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid-4">
+            <div class="footer-col">
+                <a href="#" class="logo">IRON<span>PULSE</span></a>
+                <p class="mt-2">Premium fitness facility dedicated to helping you achieve your ultimate health and body goals.</p>
+                <div class="social-links mt-2">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Programs</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a href="#">Strength Training</a></li>
+                    <li><a href="#">CrossFit</a></li>
+                    <li><a href="#">Cardio Fitness</a></li>
+                    <li><a href="#">Yoga & Mobility</a></li>
+                    <li><a href="#">Personal Training</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to our newsletter for fitness tips and gym updates.</p>
+                <form class="newsletter-form mt-2">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 IronPulse Fitness. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox for Gallery -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Enlarged gallery image">
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
